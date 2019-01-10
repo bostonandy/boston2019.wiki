@@ -1,10 +1,3 @@
----
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-title: SessionContent
-layout: default
----
 
 * Welcome and Opening Remarks - Andy Roberts
 * Which Cloud is my Cloud? - Justin Borgman
