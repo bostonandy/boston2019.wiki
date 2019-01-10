@@ -34,7 +34,7 @@
 * Azure Stream Analytics Deep Dive - Jack Benfer
 * Big data analytics, Azure ML .. | How to develop real world applications? - Sudhir Chepeni 
 * Cloud Performance Analysis and Benchmarking Best Practices - Mike Jung
-* Enhance your PowerBI Reporting with Azure Analysis Services - Charlie Pyne
+* Enhance your PowerBI Reporting with Azure Analysis Services - Charlie Pyne - [Slides](/sessioncontent/Analysis_services.pptx)
 * Power BI gets 'smarter': infuse more AI and ML into your BI processes - Varsham Papikian 
 
 
